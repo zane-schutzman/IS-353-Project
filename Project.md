@@ -40,10 +40,10 @@ We will aim to complete one or two tasks each week.
 | Complete cloud service pricing comparison       | Charlie | complete |
 | Compare backup strategies                       | Charlie | complete |
 | Conduct cyber security risk assessment          | Gbemiro | complete |
-| Recommend security controls                     | Owen | incomplete |
-| Review and improve network design               | Owen | incomplete |
-| Complete final report                           | Owen | incomplete |
-| Prepare final submission                        | Gbemiro | incomplete |
+| Recommend security controls                     | Owen | complete |
+| Review and improve network design               | Owen | complete |
+| Complete final report                           | Owen | complete |
+| Prepare final submission                        | Gbemiro | complete |
 
 ---
 
