@@ -25,5 +25,3 @@ Owen Steinetz, Charlie DiNapoli, Zane Schutzman, Gbemiro Omokayode
 [Step 10](./10_Recommend_Security_Controls.md): Recommend Security Controls
 
 [Step 11](./11_Review_and_Improve_Network_Design.md): Review and Improve Network Design
-
-[Step 12](./12_Complete_Final_Report.md): Complete Final Report
