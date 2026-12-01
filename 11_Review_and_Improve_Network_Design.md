@@ -33,3 +33,8 @@ Our risk assessment showed that a ransomware attack on the factory network is on
 
 ## Summary of Improvements
 
+Adding hybrid cloud features and AI-powered security will upgrade our network from passive defense to active protection
+
+- **Hybrid Cloud**: keeps sensitive intellectual property local while using cloud intelligence fro safer logins and reliable offside backups
+- **AI Detection and Prevention**: learns normal network behavior to spot and automatically block new threats across every VLAN
+- **Factory Protection**: guards automated machinery against unauthorized commands and ransomware shutdowns
