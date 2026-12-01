@@ -2,10 +2,23 @@
 
 ## Overview
 
+When reviewing the network design and security controls, we found a few ways to make our system even stronger. By combining hybrid cloud services with AI powered security tools, we can add an extra layer of smart protection to our offices, factories, and servers, all without making the network harder to use.
+
 ## Hybrid Cloud Integration
+
+We can keep our most sensitive company secrets (engineering designs, financial records, etc.) on our physical local file server and local backup NAS. However, we can use a hybrid cloud setup, by mixing local servers with cloud tools, to improve security and reliability.
+- **Smart Login Protection**:
+  - by connecting our office network to Microsoft 365's cloud security tools, the system can check every employee login for red flags (logging in from a strange location, using a leaked password, etc.) and block them before they reach company data
+- **Cloud Backup Monitoring**: 
+  - we will continue sending encrypted backups each night to Backblaze B2 with Object Lock (which will stop hackers from deleting our backups), while using cloud dashboards to automatically check that every backup finishes without any errors
 
 ## AI-Powered Detection and Prevention (IDPS / SIEM)
 
+
+
 ## Securing Factory Machinery with AI
 
+
+
 ## Summary of Improvements
+
