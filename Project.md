@@ -43,7 +43,6 @@ We will aim to complete one or two tasks each week.
 | Recommend security controls                     | Owen | complete |
 | Review and improve network design               | Owen | complete |
 | Complete final report                           | Owen | complete |
-| Prepare final submission                        | Gbemiro | complete |
 
 ---
 
